@@ -1,0 +1,56 @@
+.root {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.4),
+    rgba(255, 255, 255, 0.18)
+  );
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.05);
+}
+.brand {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.logo {
+  font-size: 28px;
+}
+.title {
+  font-weight: 700;
+}
+.subtitle {
+  font-size: 12px;
+}
+.tabs {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.tab {
+  background: transparent;
+  border: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.tab:hover {
+  transform: translateY(-2px);
+}
+.active {
+  background: linear-gradient(90deg, var(--accent1), var(--accent2));
+  color: white;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+}
+.addlink {
+  background: transparent;
+  border: 2px solid rgba(0, 0, 0, 0.06);
+  padding: 8px 10px;
+  border-radius: 10px;
+  cursor: pointer;
+}

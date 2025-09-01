@@ -1,0 +1,13 @@
+.view {
+  margin-top: 18px;
+  min-height: 60vh;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+  align-items: start;
+}
+@media (max-width: 720px) {
+  .view {
+    grid-template-columns: 1fr;
+  }
+}

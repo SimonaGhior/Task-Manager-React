@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "title": "Finish project report",
+    "description": "Write and format the final project report for the client.",
+    "status": "active",
+    "createdAt": "2025-08-01T09:30:00Z",
+    "deadline": "2025-08-15",
+    "deletedAt": null
+  },
+  {
+    "id": 2,
+    "title": "Contact page design",
+    "description": "Create layout and form for the website contact page.",
+    "status": "active",
+    "createdAt": "2025-08-02T10:15:00Z",
+    "deadline": "2025-08-20",
+    "deletedAt": null
+  },
+  {
+    "id": 3,
+    "title": "Backend code review",
+    "description": "Check API performance improvements and edge cases.",
+    "status": "completed",
+    "createdAt": "2025-07-25T14:00:00Z",
+    "deadline": "2025-08-05",
+    "deletedAt": null
+  },
+  {
+    "id": 4,
+    "title": "Login flow testing",
+    "description": "Verify login works on Chrome, Firefox and Safari.",
+    "status": "completed",
+    "createdAt": "2025-07-28T09:45:00Z",
+    "deadline": "2025-08-03",
+    "deletedAt": null
+  },
+  {
+    "id": 5,
+    "title": "Prepare client presentation",
+    "description": "Build slides for Monday's client meeting.",
+    "status": "deleted",
+    "createdAt": "2025-07-20T12:00:00Z",
+    "deadline": "2025-07-25",
+    "deletedAt": "2025-08-05T10:00:00Z"
+  },
+  {
+    "id": 6,
+    "title": "Requirements analysis for new project",
+    "description": "Document business requirements and acceptance criteria.",
+    "status": "deleted",
+    "createdAt": "2025-07-18T16:30:00Z",
+    "deadline": "2025-07-22",
+    "deletedAt": "2025-07-30T08:20:00Z"
+  },
+  {
+    "id": 7,
+    "title": "Implement search UX",
+    "description": "Add autocomplete and keyboard navigation to search.",
+    "status": "active",
+    "createdAt": "2025-08-03T11:10:00Z",
+    "deadline": "2025-08-18",
+    "deletedAt": null
+  },
+  {
+    "id": 8,
+    "title": "Write unit tests",
+    "description": "Add Jest tests for utilities and reducers.",
+    "status": "active",
+    "createdAt": "2025-08-04T08:00:00Z",
+    "deadline": "2025-08-12",
+    "deletedAt": null
+  },
+  {
+    "id": 9,
+    "title": "Fix mobile layout bug",
+    "description": "Resolve overflow issue on small screens.",
+    "status": "completed",
+    "createdAt": "2025-07-30T13:25:00Z",
+    "deadline": "2025-08-02",
+    "deletedAt": null
+  },
+  {
+    "id": 10,
+    "title": "Deploy staging",
+    "description": "Deploy the current branch to the staging server.",
+    "status": "completed",
+    "createdAt": "2025-07-27T15:40:00Z",
+    "deadline": "2025-07-28",
+    "deletedAt": null
+  },
+  {
+    "id": 11,
+    "title": "Create onboarding tutorial",
+    "description": "Produce a short interactive onboarding for new users.",
+    "status": "active",
+    "createdAt": "2025-08-05T09:00:00Z",
+    "deadline": "2025-08-25",
+    "deletedAt": null
+  },
+  {
+    "id": 12,
+    "title": "Refactor header component",
+    "description": "Split into smaller components and add tests.",
+    "status": "active",
+    "createdAt": "2025-08-06T10:00:00Z",
+    "deadline": "2025-08-14",
+    "deletedAt": null
+  },
+  {
+    "id": 13,
+    "title": "Optimize images",
+    "description": "Compress and serve responsive images for performance.",
+    "status": "completed",
+    "createdAt": "2025-07-22T11:30:00Z",
+    "deadline": "2025-07-30",
+    "deletedAt": null
+  },
+  {
+    "id": 14,
+    "title": "Accessibility audit",
+    "description": "Run an accessibility scan and fix critical issues.",
+    "status": "completed",
+    "createdAt": "2025-07-21T09:10:00Z",
+    "deadline": "2025-07-29",
+    "deletedAt": null
+  },
+  {
+    "id": 15,
+    "title": "Prepare release notes",
+    "description": "Write release notes for version 1.4.0.",
+    "status": "deleted",
+    "createdAt": "2025-07-15T14:10:00Z",
+    "deadline": "2025-07-18",
+    "deletedAt": "2025-08-02T12:00:00Z"
+  },
+  {
+    "id": 16,
+    "title": "Customer feedback meeting",
+    "description": "Collect feedback from the pilot customers.",
+    "status": "active",
+    "createdAt": "2025-08-02T14:00:00Z",
+    "deadline": "2025-08-10",
+    "deletedAt": null
+  },
+  {
+    "id": 17,
+    "title": "Add analytics events",
+    "description": "Track clicks on main CTAs and form submissions.",
+    "status": "active",
+    "createdAt": "2025-08-01T16:20:00Z",
+    "deadline": "2025-08-11",
+    "deletedAt": null
+  },
+  {
+    "id": 18,
+    "title": "Design system tokens",
+    "description": "Define color and spacing tokens for the UI library.",
+    "status": "completed",
+    "createdAt": "2025-07-26T10:50:00Z",
+    "deadline": "2025-07-31",
+    "deletedAt": null
+  },
+  {
+    "id": 19,
+    "title": "Improve error handling",
+    "description": "Show friendlier messages for network failures.",
+    "status": "active",
+    "createdAt": "2025-08-03T12:40:00Z",
+    "deadline": "2025-08-09",
+    "deletedAt": null
+  },
+  {
+    "id": 20,
+    "title": "Migrate CI pipeline",
+    "description": "Move tests and builds to the new CI provider.",
+    "status": "deleted",
+    "createdAt": "2025-07-10T09:00:00Z",
+    "deadline": "2025-07-20",
+    "deletedAt": "2025-07-28T11:30:00Z"
+  },
+  {
+    "id": 21,
+    "title": "Write FAQ page",
+    "description": "Draft answers for the most common user questions.",
+    "status": "completed",
+    "createdAt": "2025-07-29T08:30:00Z",
+    "deadline": "2025-08-04",
+    "deletedAt": null
+  },
+  {
+    "id": 22,
+    "title": "Design marketing banner",
+    "description": "Create visuals for the homepage promotion.",
+    "status": "active",
+    "createdAt": "2025-08-04T13:00:00Z",
+    "deadline": "2025-08-16",
+    "deletedAt": null
+  },
+  {
+    "id": 23,
+    "title": "Database cleanup",
+    "description": "Remove old test records and reclaim space.",
+    "status": "completed",
+    "createdAt": "2025-07-24T07:45:00Z",
+    "deadline": "2025-07-29",
+    "deletedAt": null
+  },
+  {
+    "id": 24,
+    "title": "Set up monitoring",
+    "description": "Configure uptime and error monitoring alerts.",
+    "status": "active",
+    "createdAt": "2025-08-05T15:10:00Z",
+    "deadline": "2025-08-21",
+    "deletedAt": null
+  },
+  {
+    "id": 25,
+    "title": "Update README",
+    "description": "Improve setup instructions and examples in README.md.",
+    "status": "completed",
+    "createdAt": "2025-07-31T10:00:00Z",
+    "deadline": "2025-08-02",
+    "deletedAt": null
+  },
+  {
+    "id": 26,
+    "title": "Customer support training",
+    "description": "Hold a short workshop for the support team.",
+    "status": "deleted",
+    "createdAt": "2025-07-12T11:20:00Z",
+    "deadline": "2025-07-19",
+    "deletedAt": "2025-07-25T09:00:00Z"
+  },
+  {
+    "id": 27,
+    "title": "A/B test signup flow",
+    "description": "Run experiment comparing two onboarding flows.",
+    "status": "active",
+    "createdAt": "2025-08-06T09:30:00Z",
+    "deadline": "2025-08-30",
+    "deletedAt": null
+  },
+  {
+    "id": 28,
+    "title": "Accessibility fixes (WCAG)",
+    "description": "Implement remaining WCAG fixes from audit.",
+    "status": "active",
+    "createdAt": "2025-08-05T11:50:00Z",
+    "deadline": "2025-08-19",
+    "deletedAt": null
+  },
+  {
+    "id": 29,
+    "title": "Refine billing flow",
+    "description": "Add retry logic and clearer payment errors.",
+    "status": "completed",
+    "createdAt": "2025-07-23T14:30:00Z",
+    "deadline": "2025-07-31",
+    "deletedAt": null
+  },
+  {
+    "id": 30,
+    "title": "Localize UI to Spanish",
+    "description": "Add Spanish translations for main screens.",
+    "status": "active",
+    "createdAt": "2025-08-02T09:10:00Z",
+    "deadline": "2025-08-28",
+    "deletedAt": null
+  },
+  {
+    "id": 31,
+    "title": "Security dependency update",
+    "description": "Upgrade vulnerable npm packages and test.",
+    "status": "deleted",
+    "createdAt": "2025-07-05T10:05:00Z",
+    "deadline": "2025-07-12",
+    "deletedAt": "2025-07-20T13:45:00Z"
+  },
+  {
+    "id": 32,
+    "title": "Polish micro-interactions",
+    "description": "Smooth hover and transition animations across the app.",
+    "status": "active",
+    "createdAt": "2025-08-06T14:40:00Z",
+    "deadline": "2025-08-24",
+    "deletedAt": null
+  }
+]

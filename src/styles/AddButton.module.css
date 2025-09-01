@@ -1,0 +1,17 @@
+.btn {
+  position: fixed;
+  right: 26px;
+  bottom: 26px;
+  width: 62px;
+  height: 62px;
+  border-radius: 50%;
+  border: 0;
+  background: linear-gradient(135deg, var(--accent2), var(--accent1));
+  color: white;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 12px 30px rgba(52, 199, 122, 0.18);
+  cursor: pointer;
+}
